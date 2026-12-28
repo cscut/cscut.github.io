@@ -24,7 +24,6 @@ const PROJECTS = [
       { type: "youtube", id: "kwOtpeu9MtU ", title: "Demonstration" }
     ],
     links: [
-      { label: "Optimization Code", url: "https://github.com/YOUR-USERNAME/soft-gripper" },
       { label: "IROS Paper (PDF)", url: "docs/Tensegrity_Pipe_Climbing_IROS2026.pdf" }
     ]
   },
