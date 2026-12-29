@@ -12,12 +12,16 @@ const PROJECTS = [
     images: [
       "images/pipe-climber/Robot.png",
       "images/pipe-climber/RobotinPipe.png",
+      "images/pipe-climber/tens7.png"
       "images/pipe-climber/robot_in_clear_tube.jpg"
+      "images/pipe-climber/tens4.png"
+      "images/pipe-climber/tens6.png"
+      
     ],
     details: [
       { heading: "Overview", text: "Existing pipeline inspection platforms are limited in their ability to climb in a variety of conditions such as different pipe diameters, pipe orientations (horizontal/vertical), and bumps/other obstacles. This robot was created to fill that gap. Notably, it is able to climb in the largest range of pipe diameters in the state of the art." },
       { heading: "My Contribution", text: "Developed the design, created a CAD of the robot, constructed and tested the robot." },
-      { heading: "Results", text: "4-12 inch diameter\nHorizontal and vertical climbing\nObstacles up to 28 degrees" },
+      { heading: "Results", text: "4-12 inch diameter/Horizontal and vertical climbing/Obstacles up to 28 degrees" },
       { heading: "What I Learned", text: "TODO: challenges, failures, and what you'd do differently." }
     ],
     videos: [
