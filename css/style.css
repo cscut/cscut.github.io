@@ -101,6 +101,7 @@ img { max-width: 100%; display: block; }
 .gallery img:hover { opacity: .85; }
 
 .detail h2 { margin-bottom: 4px; }
+.detail p { white-space: pre-line; }
 .video { margin: 16px 0; }
 .video video { width: 100%; border-radius: 10px; background: #000; }
 .embed { position: relative; aspect-ratio: 16 / 9; }
