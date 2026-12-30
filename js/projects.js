@@ -107,12 +107,15 @@ const PROJECTS = [
     team: "",
     skills: ["MATLAB"],
     images: [
-      "images/hr-analysis/1.png",
-      "images/hr-analysis/2.png"
+      "images/hr-analysis/beat_overlay.png",
+      "images/hr-analysis/boxchart.png.png",
+      "images/hr-analysis/hr_histograms.png",
+      "images/hr-analysis/rpeaks_exercise.png",
+      "images/hr-analysis/all_conditions_60s.png"
     ],
     details: [
-      { heading: "Overview", text: "TODO: describe the program and what it analyzes." },
-      { heading: "My Contribution", text: "TODO: what you wrote and tested." }
+      { heading: "Overview", text: "A MATLAB Project that takes in and analyzes the given heart raye file (ecg) and conducts various analyses including: \n  -  Finding bpm\n  -  Mapping bpm on a histogram\n  -  graphing various conditions (resting, box breathing, exercise)\n  -  Overlaying all beats over each other\n  -  Finding beat peaks\n  -  Much more!" },
+      { heading: "My Contribution", text: "Created all code given the heart rate data" }
     ],
     videos: [],
     links: []
