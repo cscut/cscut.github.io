@@ -24,7 +24,8 @@ const PROJECTS = [
       { heading: "What I Learned", text: "TODO: challenges, failures, and what you'd do differently." }
     ],
     videos: [
-      { type: "youtube", id: "kwOtpeu9MtU", title: "Demonstration" }
+      { type: "youtube", id: "kwOtpeu9MtU", title: "Simple Demonstration" }
+      { type: "youtube", id: "Ptfug1-3RQs", title: "Explanation and Showcase" }
     ],
     links: [
       { label: "IROS Paper (PDF)", url: "docs/Tensegrity_Pipe_Climbing_IROS2026.pdf" }
@@ -49,7 +50,7 @@ const PROJECTS = [
       { heading: "My Contribution", text: "Most of my work fit into two roles.\n\nResearch: I spent considerable time exploring different flip dots and previous attempts at 3D printing them. This was extremely helpful in the design and build process. I also researched and purchased the necessary materials.\n\nDesigner: Using knowledge from research, I designed a 3D printable flip dot. This included a frame that could be repeated, a dual-sided dot with an embedded magnet, and two electromagnets for actuation.\n\nI also helped manufacture the electromagnets and assemble and test the flip dots." },
       { heading: "Results", text: "• Successfully created a fully 3D printable flip dot (one of two known designs) that functions to quickly flip sides\n• Created dual-colored dots for high contrast\n• Made a prototype 2x2 design to showcase repeatability" }
     ],
-    videos: [],
+    videos: [{type: "youtube", id: "WhT5FG6-I3g", title: "Demonstration"}],
     links: []
   },
 
@@ -70,7 +71,7 @@ const PROJECTS = [
       { heading: "My Contribution", text: "I designed this car from scratch, obtained the necessary approval, and conducted all manufacturing myself." },
       { heading: "Results", text: "• Created a functioning car\n• Successfully incorporated three manufacturing techniques" }
     ],
-    videos: [],
+    videos: [{type: "youtube", id: "GXS0GKo0uRI", title: "Demonstration"}],
     links: []
   },
 
@@ -83,18 +84,18 @@ const PROJECTS = [
     team: "10152 - Orbotics (Design Team)",
     skills: ["CAD"],
     images: [
+      "images/frc/image.png",
       "images/frc/20260304_155642.jpg",
       "images/frc/20260304_155643.jpg",
       "images/frc/20260309_155604.jpg",
       "images/frc/20260312_160201.jpg",
-      "images/frc/20260318_154807.jpg",
-      "images/frc/image.png"
+      "images/frc/20260318_154807.jpg"      
     ],
     details: [
       { heading: "Overview", text: "A swerve drive system consisting of 8 motors (4 steering, 4 drive) that allow the robot to move, both autonomously and under driver control, in any direction, as well as make rapid direction changes or changes in orientation." },
       { heading: "My Contribution", text: "Lead designer" }
     ],
-    videos: [],
+    videos: [{type: "youtube", id: "f0iazX-0WAE", title: "Demonstration"}],
     links: []
   },
 
@@ -118,6 +119,6 @@ const PROJECTS = [
       { heading: "My Contribution", text: "Created all code given the heart rate data" }
     ],
     videos: [],
-    links: []
+    links: [{label: "GitHub Repo", url: "https://github.com/cscut/hr-analysis"}]
   }
 ];
