@@ -64,7 +64,8 @@ const PROJECTS = [
     skills: ["CAD", "3D Printing", "Machining", "Lathe", "Laser Cutting"],
     images: [
       "images/tm-car/image.png",
-      "images/tm-car/img2.png"
+      "images/tm-car/img2.png",
+      "images/tm-car/tmcarfinal.png"
     ],
     details: [
       { heading: "Overview", text: "To demonstrate and practice various manufacturing methods for Boston University's Terrier Motorsport, I created this car that uses:\n• Lathe (wheels)\n• Laser cutting (frame)\n• 3D printing (mounts)" },
