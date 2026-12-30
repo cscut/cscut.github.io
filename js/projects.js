@@ -41,9 +41,9 @@ const PROJECTS = [
     team: "Senior Capstone: Benjamin Harris, Rudolf Tseng",
     skills: ["CAD", "3D Printing", "Prototyping", "Circuits", "Physics"],
     images: [
-      "images/flip-dot/1.jpg",
-      "images/flip-dot/2.jpg",
-      "images/flip-dot/3.jpg"
+      "images/flipdot/IMG_20261230_191443_205.jpg",
+      "images/flipdot/IMG_20261230_191443_205_1.jpg",
+      "images/flipdot/IMG_20261230_191443_205_2.jpg"
     ],
     details: [
       { heading: "Overview", text: "To explore in interest in display technologies, I built this flip dot from scratch with a partner. This type of technology has promise and is in use in outdoor applications with harsh lighting. \n\n The goal of this project was to develop a mass producible flip dot unit that could be easily grown into larger displays" },
@@ -67,7 +67,9 @@ const PROJECTS = [
       "images/tm-car/2.jpg"
     ],
     details: [
-      { heading: "Overview", text: "TODO: description here." }
+      { heading: "Overview", text: "To demonstrate and practice various manufacturing methods for Boston University's Terrier Motorsport I created this car that uses: \n\n  -  Lathe (Wheels)\n\n  -  Laser Cutting (Frame)\n\n  -  3D Printing (Mounts)" },
+      { heading: "My Contribution", text: "I designed this car from scratch, obtained the neccesarry approval and conducted all manufacturing myself" },
+      { heading: "Results", text: "  -  Created a functioning car \n\n  -  Successfully incorporated three manufacturing techniques" }
     ],
     videos: [],
     links: []
@@ -82,9 +84,12 @@ const PROJECTS = [
     team: "10152 - Orbotics (Design Team)",
     skills: ["CAD"],
     images: [
-      "images/frc/1.jpg",
-      "images/frc/2.jpg",
-      "images/frc/3.jpg"
+      "images/frc/20260304_155642.jpg",
+      "images/frc/20260304_155643.jpg",
+      "images/frc/20260309_155604.jpg",
+      "images/frc/20260312_160201.jpg",
+      "images/frc/20260318_154807.jpg",
+      "image.png",
     ],
     details: [
       { heading: "Overview", text: "TODO: describe the swerve drive and the design constraints." },
