@@ -46,9 +46,9 @@ const PROJECTS = [
       "images/flip-dot/3.jpg"
     ],
     details: [
-      { heading: "Overview", text: "TODO: what the project is and why it matters, in 2-3 sentences." },
-      { heading: "My Contribution", text: "TODO: what you specifically designed, built, coded, or tested." },
-      { heading: "Results", text: "TODO: quantify it (cycle time, dot count, cost, etc.)." }
+      { heading: "Overview", text: "To explore in interest in display technologies, I built this flip dot from scratch with a partner. This type of technology has promise and is in use in outdoor applications with harsh lighting. \n\n The goal of this project was to develop a mass producible flip dot unit that could be easily grown into larger displays" },
+      { heading: "My Contribution", text: "Most of my work fit into two roles \n\n Research: I spent considerable time exploring different flip dots and previous attempts at 3d printing them. This was extremely helpful in the design and build process. I also researched and purchased the neccessary materials. \n\n Designer: Using knowledge from research I worked to design a 3D printable design for the flip dot. This included a frame that could repeated, a dual sided dot with embedded magnet, and two electromagnets for actuation. \n\n I also helped in the process of manufacturing the electromagnets and assembling/testing the flip dots." },
+      { heading: "Results", text: "  -  Successfully created a fully 3D printable flip dot (one of two known designs) that function to quickly flip sides. \n  -  Created dual colored dots for high contrast\n\n  -  Made a prototype 2x2 design to showcase repeatability" }
     ],
     videos: [{ type: "youtube", id: "kwOtpeu9MtU", title: "Demonstration" }],
     links: []
