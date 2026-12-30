@@ -20,8 +20,8 @@ const PROJECTS = [
     details: [
       { heading: "Overview", text: "Existing pipeline inspection platforms are limited in their ability to climb in a variety of conditions such as different pipe diameters, pipe orientations (horizontal/vertical), and bumps/other obstacles. This robot was created to fill that gap. Notably, it is able to climb in the largest range of pipe diameters in the state of the art." },
       { heading: "My Contribution", text: "Developed the design, created a CAD of the robot, constructed and tested the robot." },
-      { heading: "Results", text: "Published First Author in IEEE IROS 2026\n\n  -  4-12 inch diameter\n  -  Horizontal and vertical climbing\n  -  Obstacles up to 28 degrees" },
-      { heading: "What I Learned", text: "Iterative design, Advanced CAD assemblies, writing academic papers, prototyping, etc" }
+      { heading: "Results", text: "Published as first author at IEEE IROS 2026\n\n• 4-12 inch pipe diameters\n• Horizontal and vertical climbing\n• Obstacles up to 28 degrees" },
+      { heading: "What I Learned", text: "• Iterative design and prototyping\n• Advanced CAD assemblies\n• Writing and publishing academic papers" }
     ],
     videos: [
       { type: "youtube", id: "kwOtpeu9MtU", title: "Simple Demonstration" },
@@ -87,7 +87,7 @@ const PROJECTS = [
     date: "2026",
     role: "Lead Designer",
     team: "10152 - Orbotics (Design Team)",
-    skills: ["CAD"],
+    skills: ["CAD", "Mechanical Design", "Robotics"],
     images: [
       "images/frc/frcrobotcad.png",
       "images/frc/20260304_155642.jpg",
@@ -113,7 +113,7 @@ const PROJECTS = [
     date: "2026",
     role: "Solo Project",
     team: "",
-    skills: ["MATLAB"],
+    skills: ["MATLAB", "Data Analysis", "Signal Processing"],
     images: [
       "images/hr-analysis/beat_overlay.png",
       "images/hr-analysis/boxchart.png",
