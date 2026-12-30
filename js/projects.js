@@ -20,11 +20,11 @@ const PROJECTS = [
     details: [
       { heading: "Overview", text: "Existing pipeline inspection platforms are limited in their ability to climb in a variety of conditions such as different pipe diameters, pipe orientations (horizontal/vertical), and bumps/other obstacles. This robot was created to fill that gap. Notably, it is able to climb in the largest range of pipe diameters in the state of the art." },
       { heading: "My Contribution", text: "Developed the design, created a CAD of the robot, constructed and tested the robot." },
-      { heading: "Results", text: "• 4-12 inch diameter\n• Horizontal and vertical climbing\n• Obstacles up to 28 degrees" },
-      { heading: "What I Learned", text: "TODO: challenges, failures, and what you'd do differently." }
+      { heading: "Results", text: "Published First Author in IEEE IROS 2026\n\n  -  4-12 inch diameter\n  -  Horizontal and vertical climbing\n  -  Obstacles up to 28 degrees" },
+      { heading: "What I Learned", text: "Iterative design, Advanced CAD assemblies, writing academic papers, prototyping, etc" }
     ],
     videos: [
-      { type: "youtube", id: "kwOtpeu9MtU", title: "Simple Demonstration" }
+      { type: "youtube", id: "kwOtpeu9MtU", title: "Simple Demonstration" },
       { type: "youtube", id: "Ptfug1-3RQs", title: "Explanation and Showcase" }
     ],
     links: [
@@ -50,7 +50,9 @@ const PROJECTS = [
       { heading: "My Contribution", text: "Most of my work fit into two roles.\n\nResearch: I spent considerable time exploring different flip dots and previous attempts at 3D printing them. This was extremely helpful in the design and build process. I also researched and purchased the necessary materials.\n\nDesigner: Using knowledge from research, I designed a 3D printable flip dot. This included a frame that could be repeated, a dual-sided dot with an embedded magnet, and two electromagnets for actuation.\n\nI also helped manufacture the electromagnets and assemble and test the flip dots." },
       { heading: "Results", text: "• Successfully created a fully 3D printable flip dot (one of two known designs) that functions to quickly flip sides\n• Created dual-colored dots for high contrast\n• Made a prototype 2x2 design to showcase repeatability" }
     ],
-    videos: [{type: "youtube", id: "WhT5FG6-I3g", title: "Demonstration"}],
+    videos: [
+      { type: "youtube", id: "WhT5FG6-I3g", title: "Demonstration" }
+    ],
     links: []
   },
 
@@ -72,7 +74,9 @@ const PROJECTS = [
       { heading: "My Contribution", text: "I designed this car from scratch, obtained the necessary approval, and conducted all manufacturing myself." },
       { heading: "Results", text: "• Created a functioning car\n• Successfully incorporated three manufacturing techniques" }
     ],
-    videos: [{type: "youtube", id: "GXS0GKo0uRI", title: "Demonstration"}],
+    videos: [
+      { type: "youtube", id: "GXS0GKo0uRI", title: "Demonstration" }
+    ],
     links: []
   },
 
@@ -90,13 +94,15 @@ const PROJECTS = [
       "images/frc/20260304_155643.jpg",
       "images/frc/20260309_155604.jpg",
       "images/frc/20260312_160201.jpg",
-      "images/frc/20260318_154807.jpg"      
+      "images/frc/20260318_154807.jpg"
     ],
     details: [
       { heading: "Overview", text: "A swerve drive system consisting of 8 motors (4 steering, 4 drive) that allow the robot to move, both autonomously and under driver control, in any direction, as well as make rapid direction changes or changes in orientation." },
       { heading: "My Contribution", text: "Lead designer" }
     ],
-    videos: [{type: "youtube", id: "f0iazX-0WAE", title: "Demonstration"}],
+    videos: [
+      { type: "youtube", id: "f0iazX-0WAE", title: "Demonstration" }
+    ],
     links: []
   },
 
@@ -110,16 +116,18 @@ const PROJECTS = [
     skills: ["MATLAB"],
     images: [
       "images/hr-analysis/beat_overlay.png",
-      "images/hr-analysis/boxchart.png.png",
+      "images/hr-analysis/boxchart.png",
       "images/hr-analysis/hr_histograms.png",
       "images/hr-analysis/rpeaks_exercise.png",
       "images/hr-analysis/all_conditions_60s.png"
     ],
     details: [
-      { heading: "Overview", text: "A MATLAB Project that takes in and analyzes the given heart raye file (ecg) and conducts various analyses including: \n  -  Finding bpm\n  -  Mapping bpm on a histogram\n  -  graphing various conditions (resting, box breathing, exercise)\n  -  Overlaying all beats over each other\n  -  Finding beat peaks\n  -  Much more!" },
-      { heading: "My Contribution", text: "Created all code given the heart rate data" }
+      { heading: "Overview", text: "A MATLAB project that takes in and analyzes a given heart rate file (ECG) and runs various analyses, including:\n• Finding BPM\n• Mapping BPM on a histogram\n• Graphing various conditions (resting, box breathing, exercise)\n• Overlaying all beats on top of each other\n• Finding beat peaks\n• Much more!" },
+      { heading: "My Contribution", text: "Created all code given the heart rate data." }
     ],
     videos: [],
-    links: [{label: "GitHub Repo", url: "https://github.com/cscut/hr-analysis"}]
+    links: [
+      { label: "GitHub Repo", url: "https://github.com/cscut/hr-analysis" }
+    ]
   }
 ];
