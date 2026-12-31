@@ -128,5 +128,26 @@ const PROJECTS = [
     links: [
       { label: "GitHub Repo", url: "https://github.com/cscut/hr-analysis" }
     ]
+  },
+  {
+    id: "bb-jig",
+    title: "Battery Box Jig",
+    summary: "A laser cut jig to weld a battery box for an electric race car",
+    date: "2026",
+    role: "Duo Project, Design and Build",
+    team: "",
+    skills: ["CAD", "Laser Cutting", "Jig"],
+    images: [
+      "images/bb-jig/Screenshot 2026-11-19 170853.png",
+      "images/bb-jig/Screenshot 2026-11-21 113842.png"
+    ],
+    details: [
+      { heading: "Overview", text: "A MATLAB project that takes in and analyzes a given heart rate file (ECG) and runs various analyses, including:\n• Finding BPM\n• Mapping BPM on a histogram\n• Graphing various conditions (resting, box breathing, exercise)\n• Overlaying all beats on top of each other\n• Finding beat peaks\n• Much more!" },
+      { heading: "My Contribution", text: "Created all code given the heart rate data." }
+    ],
+    videos: [],
+    links: [
+      { label: "GitHub Repo", url: "https://github.com/cscut/hr-analysis" }
+    ]
   }
 ];
