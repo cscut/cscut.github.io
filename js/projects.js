@@ -91,7 +91,6 @@ const PROJECTS = [
     images: [
       "images/frc/frcbotcad.png",
       "images/frc/20260304_155643.jpg",
-      "images/frc/20260304_155642.jpg",
       "images/frc/20260309_155604.jpg",
       "images/frc/20260312_160201.jpg",
       "images/frc/20260318_154807.jpg"
@@ -116,7 +115,7 @@ const PROJECTS = [
     skills: ["MATLAB", "Data Analysis", "Signal Processing"],
     images: [
       "images/hr-analysis/beat_overlay.png",
-      "images/hr-analysis/boxchart.png",
+      "images/hr-analysis/hr_boxchart.png",
       "images/hr-analysis/hr_histograms.png",
       "images/hr-analysis/rpeaks_exercise.png",
       "images/hr-analysis/all_conditions_60s.png"
