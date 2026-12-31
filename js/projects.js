@@ -89,7 +89,7 @@ const PROJECTS = [
     team: "10152 - Orbotics (Design Team)",
     skills: ["CAD", "Mechanical Design", "Robotics"],
     images: [
-      "images/frc/frcrobotcad.png",
+      "images/frc/frcbotcad.png",
       "images/frc/20260304_155642.jpg",
       "images/frc/20260304_155643.jpg",
       "images/frc/20260309_155604.jpg",
