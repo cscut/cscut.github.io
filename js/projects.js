@@ -146,12 +146,10 @@ const PROJECTS = [
       "images/bb-jig/IMG_3069.jpg"
     ],
     details: [
-      { heading: "Overview", text: "A MATLAB project that takes in and analyzes a given heart rate file (ECG) and runs various analyses, including:\n• Finding BPM\n• Mapping BPM on a histogram\n• Graphing various conditions (resting, box breathing, exercise)\n• Overlaying all beats on top of each other\n• Finding beat peaks\n• Much more!" },
-      { heading: "My Contribution", text: "Created all code given the heart rate data." }
+      { heading: "Overview", text: "Creating a jig for the battery box that was placed in the Boston Universities 2027 Formula SAE Electric Race Car" },
+      { heading: "My Contribution", text: "Served as one of the designers, creating initial sketches and designs that evolved into the final designed \nLaser cut pieces for the final design and aided in assembly" }
     ],
     videos: [],
-    links: [
-      { label: "GitHub Repo", url: "https://github.com/cscut/hr-analysis" }
-    ]
+    links: []
   }
 ];
