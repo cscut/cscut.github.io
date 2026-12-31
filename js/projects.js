@@ -138,12 +138,12 @@ const PROJECTS = [
     team: "",
     skills: ["CAD", "Laser Cutting", "Jig"],
     images: [
+      "images/bb-jig/IMG_3071.jpg",
+      "images/bb-jig/IMG_2308.jpg",
       "images/bb-jig/Screenshot 2026-11-19 170853.png",
       "images/bb-jig/Screenshot 2026-11-21 113842.png",
-      "images/bb-jig/IMG_2308.jpg",
       "images/bb-jig/IMG_2369.jpg",
-      "images/bb-jig/IMG_3069.jpg",
-      "images/bb-jig/IMG_3071.jpg"
+      "images/bb-jig/IMG_3069.jpg"
     ],
     details: [
       { heading: "Overview", text: "A MATLAB project that takes in and analyzes a given heart rate file (ECG) and runs various analyses, including:\n• Finding BPM\n• Mapping BPM on a histogram\n• Graphing various conditions (resting, box breathing, exercise)\n• Overlaying all beats on top of each other\n• Finding beat peaks\n• Much more!" },
