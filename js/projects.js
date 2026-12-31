@@ -12,9 +12,9 @@ const PROJECTS = [
     images: [
       "images/pipe-climber/Robot.png",
       "images/pipe-climber/RobotinPipe.png",
-      "images/pipe-climber/tens7.png",
+      "images/pipe-climber/tens-7.png",
       "images/pipe-climber/robot_in_clear_tube.jpg",
-      "images/pipe-climber/tens4.png",
+      "images/pipe-climber/tens-4.png",
       "images/pipe-climber/tens6.png"
     ],
     details: [
