@@ -90,8 +90,8 @@ const PROJECTS = [
     skills: ["CAD", "Mechanical Design", "Robotics"],
     images: [
       "images/frc/frcbotcad.png",
-      "images/frc/20260304_155642.jpg",
       "images/frc/20260304_155643.jpg",
+      "images/frc/20260304_155642.jpg",
       "images/frc/20260309_155604.jpg",
       "images/frc/20260312_160201.jpg",
       "images/frc/20260318_154807.jpg"
